@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Me | The Editorial Executive</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#5c5e6e",
+              "on-secondary": "#f6f9ff",
+              "on-tertiary-container": "#525464",
+              "tertiary-dim": "#505262",
+              "secondary-container": "#dcedff",
+              "primary": "#8d4b56",
+              "surface-dim": "#bfddff",
+              "on-secondary-fixed": "#374655",
+              "surface-container": "#e3efff",
+              "primary-fixed-dim": "#ee9da8",
+              "tertiary-fixed-dim": "#d8d8ec",
+              "tertiary-fixed": "#e6e6fa",
+              "on-primary": "#fff7f7",
+              "tertiary-container": "#e6e6fa",
+              "tertiary": "#5c5e6e",
+              "primary-dim": "#7f404a",
+              "primary-container": "#feaab6",
+              "on-error-container": "#65000b",
+              "outline-variant": "#91b5dc",
+              "inverse-surface": "#000f1e",
+              "on-surface": "#063555",
+              "primary-fixed": "#feaab6",
+              "surface-container-high": "#d9eaff",
+              "on-secondary-fixed-variant": "#536372",
+              "on-primary-fixed-variant": "#6e323d",
+              "on-secondary-container": "#495867",
+              "error": "#ac3434",
+              "secondary": "#516170",
+              "surface-container-low": "#edf4ff",
+              "inverse-on-surface": "#8c9fb4",
+              "on-background": "#063555",
+              "inverse-primary": "#feaab6",
+              "on-primary-fixed": "#491520",
+              "on-primary-container": "#642a34",
+              "on-surface-variant": "#3d6284",
+              "on-tertiary-fixed": "#404251",
+              "secondary-dim": "#455564",
+              "secondary-fixed": "#dcedff",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary": "#faf8ff",
+              "on-error": "#fff7f6",
+              "error-container": "#f56965",
+              "surface-variant": "#cee5ff",
+              "secondary-fixed-dim": "#cedff1",
+              "background": "#f7f9ff",
+              "surface-container-highest": "#cee5ff",
+              "error-dim": "#70030f",
+              "surface-tint": "#8d4b56",
+              "outline": "#5a7ea2",
+              "surface-bright": "#f7f9ff",
+              "surface": "#f7f9ff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .noto-serif { font-family: 'Noto Serif', serif; }
+        .manrope { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface manrope selection:bg-primary-container selection:text-on-primary-container">
+<!-- Header / Navigation Shell -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md z-50 flex justify-between items-center px-8 py-3 shadow-[0_12px_24px_rgba(6,53,85,0.06)]">
+<div class="text-xl font-bold italic text-slate-900 dark:text-slate-100 noto-serif">The Editorial Executive</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 transition-colors hover:scale-105 duration-300 text-[0.75rem] tracking-widest uppercase" href="#">Home</a>
+<a class="text-[#8d4b56] dark:text-[#feaab6] border-b-2 border-[#8d4b56] pb-1 font-bold hover:scale-105 transition-transform duration-300 text-[0.75rem] tracking-widest uppercase" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 transition-colors hover:scale-105 duration-300 text-[0.75rem] tracking-widest uppercase" href="#">Projects</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 transition-colors hover:scale-105 duration-300 text-[0.75rem] tracking-widest uppercase" href="#">Development</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 transition-colors hover:scale-105 duration-300 text-[0.75rem] tracking-widest uppercase" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface cursor-pointer hover:scale-110 transition-transform" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-7">
+<span class="text-[0.75rem] tracking-[0.2em] uppercase text-primary font-bold mb-4 block">Curated Profile</span>
+<h1 class="text-6xl md:text-8xl noto-serif font-bold text-on-surface leading-tight mb-8">About Me.</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant leading-relaxed max-w-2xl">
+                        A Master’s in Management candidate bridging the gap between customer-centric operations and data-driven strategic thinking.
+                    </p>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl transform rotate-2 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a business leader in a modern setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAmzvhJmPkRhp-GgzJj5r0C1dUPpJ0SdHTSLxCiz6Pf8zzi3vUMWUtW3YlVK1K1CIcIRP2BKUb7L-SN9H0i8xd8Z7xrGk2o3RE2pzzUv-nDFu_OOec-CCXr9hV4wdfymJP3V8Cz4FjAzytqVxtyc7fcQ1MTUtZFva3f8Y3-048EPhovpscIT8HNVPD4fvYgVOQ8LKAlo7QuSGhgBvjJgQkCjnMKEfZY__0-N9HEcfvjLQnIyT4V2DU1AsAx7VFKXU7sRSyJ7pwkA"/>
+</div>
+<div class="absolute -bottom-6 -left-6 aspect-square w-48 rounded-xl overflow-hidden shadow-2xl transform -rotate-6 border-4 border-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Minimalist modern office workspace with a notebook and coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU7pegUIerHGmCDeozb7Y6dG7fvQJUq7C7W1UVFlaOZghzAvtTua-kxUZhkFeWprG8Ba6L1i8o5X6WzkJN5wY_fAwjUeghufR9mebAIKgdK3UN1KsHISiqUiCaQCiFSwtwiWaCMSwmzsPC6ixLpFU9Yew6QHloMUHzGxo3zqYCv90GBEm_CJaSt2yb3d9ZkxaobMULlv5RHFnmY6T3RhtE1Vf5zN9GyH65yMjqxA0s_d_Rjx8fwUrW7zx_XTW4GNOlN5cQHJIgMQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Academic & Experience Bento -->
+<section class="bg-surface-container-low py-24 mb-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Academic Focus -->
+<div class="md:col-span-2 bg-surface-container-lowest p-12 rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary mb-6 text-4xl" data-icon="school">school</span>
+<h2 class="text-3xl noto-serif font-bold mb-6">Academic Excellence</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                                Currently pursuing a Master’s in Management, I am honing my skills in business analysis, high-level communication, and strategic problem-solving. My education is the laboratory where I refine the frameworks for tomorrow's business challenges.
+                            </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded-md text-sm font-medium">Business Analysis</span>
+<span class="bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded-md text-sm font-medium">Strategic Thinking</span>
+<span class="bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded-md text-sm font-medium">Global Communication</span>
+</div>
+</div>
+<!-- Customer Experience -->
+<div class="bg-primary-container p-12 rounded-xl flex flex-col justify-center">
+<h3 class="text-2xl noto-serif font-bold text-on-primary-container mb-4">Frontline Foundations</h3>
+<p class="text-on-primary-container/80 leading-relaxed mb-6">
+                            My experience in customer-facing roles has provided a rare, ground-level perspective on consumer needs and organizational agility.
+                        </p>
+<div class="w-full h-1 bg-on-primary-container/20 rounded-full overflow-hidden">
+<div class="w-full h-full bg-primary"></div>
+</div>
+</div>
+<!-- Career Goal -->
+<div class="bg-surface-container-highest p-12 rounded-xl flex flex-col items-center text-center">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-6 shadow-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="text-xl font-bold mb-4">The North Star</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Building a definitive foundation in business and product analysis to bridge the gap between user desire and corporate strategy.
+                        </p>
+</div>
+<!-- Vision -->
+<div class="md:col-span-2 relative overflow-hidden rounded-xl h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Abstract architecture with clean lines and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCup3mJe6ZzdOR-wexTBUweJ7EQCqmFeViXKBk4YMhbX1NXWGtnVGO7tF8uL_vKJayncv69CQxXvUrvKkbR--syOkh62585ljIB81brzfP3Ky1HdsYwOZPn-h7qRfMG3hKBI3-p7BgVREBdmt1sCsnxV4qV-pIGZQL6oSthtsDeyUBYJEZPAxe8AcB9L4q4Pz-SXKXLsRHNtNmeBHmst8kTK0_hcCadFm7s2RzR1xxwfX6V09m98Y-i-O8_rIBEd9zUGiHZnp77sA"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/80 to-transparent p-12 flex flex-col justify-end">
+<h3 class="text-white text-3xl noto-serif font-bold mb-2">Long-term Vision</h3>
+<p class="text-white/80 max-w-md">Driving leadership and innovation through a synthesis of empathy and data.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interests & Strengths Asymmetric Layout -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="flex flex-col md:flex-row gap-16">
+<!-- Left: Interests Mood Board -->
+<div class="w-full md:w-1/2">
+<h2 class="text-4xl noto-serif font-bold mb-12">Core Interests</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="bg-surface-container rounded-xl p-8 aspect-square flex flex-col justify-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="psychology">psychology</span>
+<h4 class="font-bold">Customer Behavior</h4>
+</div>
+<div class="rounded-xl overflow-hidden aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="Team collaborating around a wooden table in a brightly lit office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj7WzhNIhvwSj8MPRKRUYk44C8I7GNvVxYRZLS3CwYYGn_PwSKmCU5u4n57wnyx0IlCQTq5P-UDVVBwYGFTMYLSj_4MnBtCO1Vcz2nFfryh6MnOXFMxoVBB15XPwI-wySmWrjabUjs6vOMG4iCGAk5WRcEloqliRirHK-dYwLSR6g2MYLLkOotMOk2My8UMno0OtkMajceeWPaJUaO4wyx8MVTTFSXvLNqAY0hVC7O1gwJ3Syre3K7fcGuqRhuGpuIQBcIXuP05g"/>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="rounded-xl overflow-hidden aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="Financial charts and data visualizations on a clean screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC__Ur3I9KSF4hPE9od8cTt_OHT_U8ZhTvox_2HpMx8YjXA5Mgq9hOqCDeE-GW6D8zqCUfBnEawu2UwxvadoMxPYrad8A-VM24Ryk9O87HEXk1bNEmn1VJWRYU4l5xnukySKYiahQN8fAf2yh-k2Jw87lmplp0J7Un1ZKBAPSyl6ga0xeEMkSflgE0INR2qnUwOTq1j6sbUFzbojQXk7cZ8Q29hNGX22enrppmRRkEGQsNRdgokblTA_eDTl50-xuTR46pj-v2v6g"/>
+</div>
+<div class="bg-secondary-container rounded-xl p-8 aspect-square flex flex-col justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl mb-4" data-icon="insights">insights</span>
+<h4 class="font-bold text-on-secondary-container">Data-Driven Insights</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Strengths & Development -->
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<div class="mb-16">
+<h3 class="text-2xl font-bold mb-8 flex items-center gap-4">
+<span class="w-8 h-[2px] bg-primary"></span>
+                            Professional Strengths
+                        </h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="text-primary font-bold noto-serif italic text-2xl">01</span>
+<div>
+<h4 class="font-bold mb-1">Communication</h4>
+<p class="text-on-surface-variant text-sm">Articulating complex ideas with clarity and purpose across all levels of an organization.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="text-primary font-bold noto-serif italic text-2xl">02</span>
+<div>
+<h4 class="font-bold mb-1">Adaptability</h4>
+<p class="text-on-surface-variant text-sm">Thriving in dynamic environments and pivoting strategies based on evolving market needs.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="text-primary font-bold noto-serif italic text-2xl">03</span>
+<div>
+<h4 class="font-bold mb-1">Problem-solving</h4>
+<p class="text-on-surface-variant text-sm">Approaching challenges with a curious mind and a solution-oriented framework.</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-8 flex items-center gap-4">
+<span class="w-8 h-[2px] bg-outline-variant"></span>
+                            Growth Trajectory
+                        </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="p-6 border border-outline-variant/20 rounded-lg">
+<p class="text-sm font-semibold mb-2">Analytical thinking</p>
+<div class="h-1 bg-surface-container rounded-full"><div class="h-full bg-outline w-3/4 rounded-full"></div></div>
+</div>
+<div class="p-6 border border-outline-variant/20 rounded-lg">
+<p class="text-sm font-semibold mb-2">Decision-making</p>
+<div class="h-1 bg-surface-container rounded-full"><div class="h-full bg-outline w-2/3 rounded-full"></div></div>
+</div>
+<div class="p-6 border border-outline-variant/20 rounded-lg">
+<p class="text-sm font-semibold mb-2">Time management</p>
+<div class="h-1 bg-surface-container rounded-full"><div class="h-full bg-outline w-4/5 rounded-full"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Closing -->
+<section class="max-w-4xl mx-auto px-8 text-center pb-12">
+<h2 class="text-4xl noto-serif font-bold mb-8">Ready to collaborate?</h2>
+<p class="text-lg text-on-surface-variant mb-10">I am always open to discussing new opportunities, strategic partnerships, or just sharing insights over a coffee.</p>
+<a class="inline-flex items-center gap-3 bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-4 rounded-full font-semibold shadow-lg hover:scale-105 transition-transform" href="#">
+                Get in touch
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#edf4ff] dark:bg-slate-950 full-width py-16 mt-20">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-semibold text-[#063555] dark:text-slate-100 noto-serif">The Editorial Executive</div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:underline decoration-[#feaab6] underline-offset-4 manrope text-sm" href="#">LinkedIn</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline decoration-[#feaab6] underline-offset-4 manrope text-sm" href="#">Contact</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline decoration-[#feaab6] underline-offset-4 manrope text-sm" href="#">Privacy</a>
+</div>
+<p class="text-slate-500 dark:text-slate-400 manrope text-sm">© 2024 The Editorial Executive. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

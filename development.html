@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Professional Development | Yakshita Singh</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="scripts/tailwind-config.js"></script>
+    <link href="styles/global.css" rel="stylesheet"/>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container page-transition">
+
+    <!-- Top Navigation Shell -->
+    <header class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full glass-nav flex justify-between items-center px-8 py-3 z-50">
+        <a href="index.html" class="text-xl font-bold italic text-slate-900 dark:text-slate-100 font-headline hover:opacity-80 transition-opacity">Yakshita Singh</a>
+        <nav class="hidden md:flex gap-1 items-center">
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="index.html">Home</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="about.html">About</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="projects.html">Projects</a>
+            <a class="px-5 py-2 rounded-full bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed font-bold tracking-widest uppercase text-xs transition-all active:scale-95" href="development.html">Development</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <button id="theme-toggle" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:scale-110 transition-transform shadow-sm" aria-label="Toggle Dark Mode">
+                <span class="material-symbols-outlined dark:hidden" data-icon="dark_mode">dark_mode</span>
+                <span class="material-symbols-outlined hidden dark:block text-primary-fixed" data-icon="light_mode">light_mode</span>
+            </button>
+            <a href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank" class="hidden md:flex">
+                <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:scale-110 transition-transform" data-icon="account_circle">account_circle</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Pill -->
+    <nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[320px] rounded-[2rem] glass-nav z-[60] flex justify-between items-center px-4 py-3 shadow-[0_12px_24px_rgba(0,0,0,0.1)] dark:shadow-[0_12px_24px_rgba(0,0,0,0.4)]">
+        <a href="index.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Home">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="home">home</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Home</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="About">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="person">person</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">About</span>
+        </a>
+        <a href="projects.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Projects">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="dashboard">dashboard</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Work</span>
+        </a>
+        <a href="development.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed transition-colors active:scale-95" aria-label="Development">
+            <span class="material-symbols-outlined text-[1.4rem]" style="font-variation-settings: 'FILL' 1" data-icon="insights">insights</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5">Grow</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Contact">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="mail">mail</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Contact</span>
+        </a>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <!-- Header Section -->
+        <header class="mb-16 text-center md:text-left reveal-on-scroll">
+            <div class="inline-block px-4 py-1 rounded-full bg-tertiary-container dark:bg-slate-800 border border-white/20 text-on-tertiary-container dark:text-slate-200 text-[0.75rem] tracking-[0.2em] uppercase font-bold mb-4">Growth Journal</div>
+            <h1 class="text-5xl md:text-7xl font-bold font-headline text-on-surface leading-tight">Professional <br/>Development</h1>
+            <p class="mt-6 text-xl text-on-surface-variant dark:text-slate-300 max-w-2xl font-body leading-relaxed">
+                A curated reflection on the intersection of strategic learning, team cooperation, and the evolving landscape of professional growth.
+            </p>
+        </header>
+
+        <!-- Professional Development Section (Bento Grid) -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-20">
+            <!-- Learning Goals -->
+            <div class="md:col-span-8 bg-surface-container-lowest dark:bg-slate-800 border border-white/50 dark:border-white/5 p-8 rounded-[2rem] premium-shadow dark:shadow-[0_8px_32px_rgba(0,0,0,0.3)] reveal-on-scroll delay-100">
+                <div class="flex items-center gap-3 mb-8">
+                    <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="auto_awesome">auto_awesome</span>
+                    <h2 class="text-2xl font-bold font-headline">Personal Learning Goals</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-surface-container-low dark:bg-slate-700 flex items-center justify-center border border-white/20">
+                            <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="psychology">psychology</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface">Analytical Thinking</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-slate-400 leading-relaxed">Enhancing problem-solving to carry out highly informed data-driven decisions.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-surface-container-low dark:bg-slate-700 flex items-center justify-center border border-white/20">
+                            <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="forum">forum</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface">Professional Comm.</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-slate-400 leading-relaxed">Conveying complex ideas in a clear and confident manner in formal environments.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-surface-container-low dark:bg-slate-700 flex items-center justify-center border border-white/20">
+                            <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="timer">timer</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface">Time Management</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-slate-400 leading-relaxed">Better organizational skills to balance between academic tasks and practical work.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Download CTA Card -->
+            <div class="md:col-span-4 bg-primary dark:bg-primary-dim rounded-[2rem] p-8 flex flex-col justify-between text-on-primary relative overflow-hidden group premium-shadow reveal-on-scroll delay-200">
+                <div class="relative z-10">
+                    <h3 class="text-3xl font-bold font-headline mb-4">Ready for the Next Chapter</h3>
+                    <p class="text-on-primary/90 mb-8 max-w-xs">Review my full professional history and academic achievements in a single document.</p>
+                </div>
+                <a class="relative z-10 w-full py-4 rounded-full bg-primary-container dark:bg-slate-900 border border-white/20 text-on-primary-container dark:text-slate-100 font-bold text-center flex items-center justify-center gap-2 hover:scale-105 transition-transform duration-300 shadow-md" href="assets/resume.pdf" download>
+                    <span class="material-symbols-outlined" data-icon="download">download</span>
+                    Download My CV
+                </a>
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[rgba(255,255,255,0.2)] rounded-full blur-3xl"></div>
+            </div>
+
+            <!-- Career Goals (Short/Long) -->
+            <div class="md:col-span-6 bg-surface-container-low dark:bg-slate-800 p-8 rounded-[2rem] border border-white/50 dark:border-white/5 reveal-on-scroll delay-100">
+                <h3 class="text-xl font-bold font-headline mb-6 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="flag">flag</span>
+                    Short-Term Career Vision
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 p-4 bg-surface-container-lowest dark:bg-slate-700 rounded-2xl border border-white/20 shadow-sm">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed mt-0.5" data-icon="check_circle">check_circle</span>
+                        <span class="text-on-surface dark:text-slate-200 font-medium text-sm">Gain hands-on experience through internships putting academic knowledge into practice.</span>
+                    </li>
+                    <li class="flex items-start gap-3 p-4 bg-surface-container-lowest dark:bg-slate-700 rounded-2xl border border-white/20 shadow-sm">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed mt-0.5" data-icon="check_circle">check_circle</span>
+                        <span class="text-on-surface dark:text-slate-200 font-medium text-sm">Secure a business analyst or product analyst role dealing with customer needs.</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="md:col-span-6 bg-surface-container-low dark:bg-slate-800 p-8 rounded-[2rem] border border-white/50 dark:border-white/5 reveal-on-scroll delay-200">
+                <h3 class="text-xl font-bold font-headline mb-6 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="rocket_launch">rocket_launch</span>
+                    Long-Term Ambition
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 p-4 bg-surface-container-lowest dark:bg-slate-700 rounded-2xl border border-white/20 shadow-sm">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed mt-0.5" data-icon="star">star</span>
+                        <span class="text-on-surface dark:text-slate-200 font-medium text-sm">Develop into a leading role focusing on product management and leading teams.</span>
+                    </li>
+                    <li class="flex items-start gap-3 p-4 bg-surface-container-lowest dark:bg-slate-700 rounded-2xl border border-white/20 shadow-sm">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed mt-0.5" data-icon="star">star</span>
+                        <span class="text-on-surface dark:text-slate-200 font-medium text-sm">Drive innovation within an organization, backed by strategic decisions and data.</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Reflections & Peer Feedback (Pinterest Columns) -->
+        <section class="mb-20">
+            <div class="flex items-end justify-between mb-10 reveal-on-scroll">
+                <h2 class="text-4xl font-bold font-headline">Reflective Journals</h2>
+                <div class="hidden md:block h-[1px] flex-grow mx-8 bg-outline-variant/30 dark:bg-white/10"></div>
+            </div>
+            
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+                
+                <!-- Reflection 1 -->
+                <div class="break-inside-avoid bg-surface-container-lowest dark:bg-slate-800 p-8 rounded-3xl border border-outline-variant/10 dark:border-white/5 shadow-sm hover:shadow-md transition-shadow reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="forum">forum</span>
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-surface-variant dark:text-slate-500">Post 1</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Professional Communication</h3>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-2 custom-scrollbar">
+                        Effective communication was one of the most significant skills that I acquired. I learned that changing communication style based on the customer is very important in achieving engagement and a better experience. As a Sales Associate, it helped me adapt to varied backgrounds. In the future, I aim to sharpen my formal forms of communication, especially for business presentations.
+                    </p>
+                </div>
+
+                <!-- Reflection 2 -->
+                <div class="break-inside-avoid bg-surface-container dark:bg-slate-800/80 p-8 rounded-3xl border border-white/50 dark:border-white/5 reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="hub">hub</span>
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-surface-variant dark:text-slate-500">Post 2</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Digital Transformation</h3>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-2 custom-scrollbar">
+                        My coursework helped me gain insight into how digital technologies (AI, cloud computing) transform industries like banking. During the ANZ project, it assisted me to relate between theory and practice and enhanced my critical thinking. This knowledge is crucial for business or product analysis positions to comprehend digital transformation and safeguard a competitive edge.
+                    </p>
+                </div>
+
+                <!-- Peer Feedback Section -->
+                <div class="break-inside-avoid bg-secondary-container dark:bg-slate-800 p-8 rounded-3xl border-2 border-dashed border-outline-variant/30 dark:border-white/10 premium-shadow reveal-on-scroll delay-200">
+                    <h3 class="text-lg font-bold font-headline mb-6 flex items-center gap-2 text-on-secondary-container dark:text-slate-200">
+                        <span class="material-symbols-outlined" data-icon="diversity_3">diversity_3</span>
+                        Peer Evaluation & Reflection
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute -top-4 -left-2 text-4xl text-on-secondary-container/10 dark:text-white/5" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+                            <p class="italic text-on-secondary-container dark:text-slate-300 relative z-10 text-sm">
+                                "My peers complimented my ability to communicate effectively and participate in group discussions without issues sharing ideas. However, they rightly proposed that I need to become better at time management and organization to meet deadlines and balance individual performance with general productivity."
+                            </p>
+                        </div>
+                        <div class="p-4 bg-surface-container-lowest dark:bg-slate-700/50 rounded-xl border border-white/20">
+                            <p class="text-xs text-on-secondary-container dark:text-slate-400 font-medium">
+                                <strong>Adaptation:</strong> I have begun to have clearer priorities, divide tasks into smaller steps, and manage time without procrastination.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reflection 3 -->
+                <div class="break-inside-avoid bg-surface-container-lowest dark:bg-slate-800 p-8 rounded-3xl border border-outline-variant/10 dark:border-white/5 shadow-sm reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="groups">groups</span>
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-surface-variant dark:text-slate-500">Post 3</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Teammanship and Cooperation</h3>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-2 custom-scrollbar">
+                        Group projects taught me that effective teamwork involves communication, respect, and coordination. Initially difficult, dealing with diverse views improved my interactive skills and ability to listen actively. Teamwork is an effective way to enhance performance, and I aspire to be more assured in leadership aspects of working in groups.
+                    </p>
+                </div>
+
+                <!-- Reflection 4 -->
+                <div class="break-inside-avoid bg-surface-container dark:bg-slate-800/80 p-8 rounded-3xl border border-white/50 dark:border-white/5 reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="schedule">schedule</span>
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-surface-variant dark:text-slate-500">Post 4</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Time Management & Balancing</h3>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-2 custom-scrollbar">
+                        Working as an academic, preparing assignments, and working simultaneously challenged my time planning. Gradually, strategies like setting daily goals, planning, and beating procrastination assisted me in being more efficient and disciplined. I strive to enhance this expertise through systematic planning.
+                    </p>
+                </div>
+
+                <!-- Reflection 5 -->
+                <div class="break-inside-avoid bg-tertiary-container dark:bg-slate-800 p-8 rounded-3xl border border-white/50 dark:border-white/5 premium-shadow reveal-on-scroll delay-200">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-on-tertiary-container dark:text-primary-fixed" data-icon="favorite">favorite</span>
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-tertiary-container/60 dark:text-slate-500">Post 5</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-on-tertiary-container dark:text-slate-100">Product & Customer-Centric Mindset</h3>
+                    <p class="text-sm text-on-tertiary-container dark:text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-2 custom-scrollbar">
+                        My SHIVAANI project reinforced that effective products must satisfy customer needs and bring value. Watching customer behavior keenly in my current job has amplified my ability to deal with customers efficiently. Customer knowledge is critical in decision-making and creating meaningful solutions in relevance to market expectations.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low dark:bg-slate-950 py-16 mt-20 border-t border-outline-variant/20 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <div class="text-lg font-semibold text-[#063555] dark:text-slate-100 font-headline mb-2 italic">Yakshita Singh</div>
+                <p class="text-slate-500 dark:text-slate-400 font-body text-sm">© 2026 Yakshita Singh. All rights reserved.</p>
+            </div>
+            <div class="flex items-center gap-12 text-sm font-body">
+                <a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-fixed transition-colors tracking-widest uppercase text-xs font-bold" href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank">LinkedIn</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-fixed transition-colors tracking-widest uppercase text-xs font-bold" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+        .dark .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(141,75,86,0.5);
+            border-radius: 4px;
+        }
+    </style>
+</body>
+</html>

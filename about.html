@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About | Yakshita Singh</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="scripts/tailwind-config.js"></script>
+    <link href="styles/global.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container page-transition">
+
+    <!-- Header / Navigation Shell -->
+    <nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full glass-nav z-50 flex justify-between items-center px-8 py-3 shadow-[0_12px_24px_rgba(6,53,85,0.06)]">
+        <a href="index.html" class="text-xl font-bold italic text-slate-900 dark:text-slate-100 font-headline hover:opacity-80 transition-opacity">Yakshita Singh</a>
+        <div class="hidden md:flex gap-1 items-center">
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="index.html">Home</a>
+            <a class="px-5 py-2 rounded-full bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed font-bold tracking-widest uppercase text-xs transition-all active:scale-95" href="about.html">About</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="projects.html">Projects</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="development.html">Development</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="contact.html">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button id="theme-toggle" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:scale-110 transition-transform shadow-sm" aria-label="Toggle Dark Mode">
+                <span class="material-symbols-outlined dark:hidden" data-icon="dark_mode">dark_mode</span>
+                <span class="material-symbols-outlined hidden dark:block text-primary-fixed" data-icon="light_mode">light_mode</span>
+            </button>
+            <a href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank" class="hidden md:flex">
+                <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:scale-110 transition-transform" data-icon="account_circle">account_circle</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Pill -->
+    <nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[320px] rounded-[2rem] glass-nav z-[60] flex justify-between items-center px-4 py-3 shadow-[0_12px_24px_rgba(0,0,0,0.1)] dark:shadow-[0_12px_24px_rgba(0,0,0,0.4)]">
+        <a href="index.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Home">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="home">home</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Home</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed transition-colors active:scale-95" aria-label="About">
+            <span class="material-symbols-outlined text-[1.4rem]" style="font-variation-settings: 'FILL' 1" data-icon="person">person</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5">About</span>
+        </a>
+        <a href="projects.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Projects">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="dashboard">dashboard</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Work</span>
+        </a>
+        <a href="development.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Development">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="insights">insights</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Grow</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Contact">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="mail">mail</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Contact</span>
+        </a>
+    </nav>
+
+    <main class="pt-32 pb-20">
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-8 mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+                <div class="lg:col-span-7 reveal-on-scroll delay-100">
+                    <span class="text-[0.75rem] tracking-[0.2em] uppercase text-primary font-bold mb-4 block">Curated Profile</span>
+                    <h1 class="text-6xl md:text-8xl font-headline font-bold text-on-surface leading-tight mb-8">About Me.</h1>
+                    <p class="text-xl md:text-2xl text-on-surface-variant dark:text-slate-300 leading-relaxed max-w-2xl">
+                        A Master’s in Management candidate bridging the gap between customer-centric operations and data-driven strategic thinking.
+                    </p>
+                </div>
+                <div class="lg:col-span-5 relative reveal-on-scroll delay-300">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl transform rotate-2 bg-surface-container dark:bg-slate-800 border border-white/20">
+                        <img class="w-full h-full object-cover" data-alt="Portrait" src="assets/yakshita.jpeg"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic & Experience Bento -->
+        <section class="bg-surface-container-low dark:bg-slate-900/50 py-24 mb-24">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Academic Focus -->
+                    <div class="md:col-span-2 bg-surface-container-lowest dark:bg-slate-800 p-12 rounded-3xl shadow-sm flex flex-col justify-between reveal-on-scroll delay-100 border border-white/50 dark:border-white/5">
+                        <div>
+                            <span class="material-symbols-outlined text-primary mb-6 text-4xl" data-icon="school">school</span>
+                            <h2 class="text-3xl font-headline font-bold mb-6">Academic Excellence</h2>
+                            <p class="text-lg text-on-surface-variant dark:text-slate-300 leading-relaxed mb-8">
+                                Currently pursuing a Master’s in Management at ICL, I am honing my skills in business management, high-level communication, and strategic problem-solving. It is here that I build the foundations of my business acumen.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="bg-tertiary-container dark:bg-slate-700 text-on-tertiary-container dark:text-slate-200 px-4 py-2 rounded-md text-sm font-medium">Management</span>
+                            <span class="bg-tertiary-container dark:bg-slate-700 text-on-tertiary-container dark:text-slate-200 px-4 py-2 rounded-md text-sm font-medium">Business Analysis</span>
+                            <span class="bg-tertiary-container dark:bg-slate-700 text-on-tertiary-container dark:text-slate-200 px-4 py-2 rounded-md text-sm font-medium">Communication</span>
+                        </div>
+                    </div>
+
+                    <!-- Customer Experience -->
+                    <div class="bg-primary-container dark:bg-primary-dim p-12 rounded-3xl flex flex-col justify-center reveal-on-scroll delay-200 shadow-md">
+                        <h3 class="text-2xl font-headline font-bold text-on-primary-container dark:text-white mb-4">Frontline Foundations</h3>
+                        <p class="text-on-primary-container/80 dark:text-white/80 leading-relaxed mb-6">
+                            Working as a Sales Associate, I actively interact with people from varied backgrounds, improving my ability to adapt and decode customer needs.
+                        </p>
+                        <div class="w-full h-1 bg-on-primary-container/20 dark:bg-white/20 rounded-full overflow-hidden">
+                            <div class="w-[85%] h-full bg-primary dark:bg-primary-fixed"></div>
+                        </div>
+                    </div>
+
+                    <!-- Career Goal -->
+                    <div class="bg-surface-container-highest dark:bg-slate-800 p-12 rounded-3xl flex flex-col items-center text-center reveal-on-scroll delay-300 border border-white/50 dark:border-white/5 shadow-sm">
+                        <div class="w-20 h-20 bg-white dark:bg-slate-700 rounded-full flex items-center justify-center mb-6 shadow-md border border-white/20">
+                            <span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">The North Star</h3>
+                        <p class="text-on-surface-variant dark:text-slate-300 text-sm leading-relaxed">
+                            A flexible and ambitious journey towards becoming a well-rounded business professional.
+                        </p>
+                    </div>
+
+                    <!-- Vision -->
+                    <div class="md:col-span-2 relative overflow-hidden rounded-3xl h-[300px] reveal-on-scroll delay-400 premium-shadow">
+                        <img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract dark architecture" src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80"/>
+                        <div class="absolute inset-0 bg-gradient-to-r from-on-surface/90 to-transparent p-12 flex flex-col justify-end">
+                            <h3 class="text-white text-3xl font-headline font-bold mb-2">Long-term Vision</h3>
+                            <p class="text-white/80 max-w-md">Driving leadership and innovation through a synthesis of empathy, resilience, and data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests & Strengths Asymmetric Layout -->
+        <section class="max-w-7xl mx-auto px-8 mb-24">
+            <div class="flex flex-col md:flex-row gap-16">
+                <!-- Left: Interests Mood Board -->
+                <div class="w-full md:w-1/2 reveal-on-scroll">
+                    <h2 class="text-4xl font-headline font-bold mb-12">Core Interests</h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="bg-surface-container dark:bg-slate-800 rounded-3xl p-8 aspect-square flex flex-col justify-center border border-white/50 dark:border-white/5">
+                                <span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="psychology">psychology</span>
+                                <h4 class="font-bold">Customer Behavior</h4>
+                            </div>
+                            <div class="rounded-3xl overflow-hidden aspect-[3/4]">
+                                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"/>
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <div class="rounded-3xl overflow-hidden aspect-[3/4]">
+                                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"/>
+                            </div>
+                            <div class="bg-secondary-container dark:bg-slate-700 rounded-3xl p-8 aspect-square flex flex-col justify-center border border-white/50 dark:border-white/5">
+                                <span class="material-symbols-outlined text-on-secondary-container dark:text-slate-200 text-4xl mb-4" data-icon="insights">insights</span>
+                                <h4 class="font-bold text-on-secondary-container dark:text-slate-200">Data-Driven Insights</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Strengths & Development -->
+                <div class="w-full md:w-1/2 flex flex-col justify-center reveal-on-scroll delay-200">
+                    <div class="mb-16">
+                        <h3 class="text-2xl font-bold mb-8 flex items-center gap-4">
+                            <span class="w-8 h-[2px] bg-primary"></span>
+                            Professional Strengths
+                        </h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <span class="text-primary font-bold font-headline italic text-2xl">01</span>
+                                <div>
+                                    <h4 class="font-bold mb-1">Communication</h4>
+                                    <p class="text-on-surface-variant dark:text-slate-300 text-sm">Articulating complex ideas with clarity and communicating effectively across diverse backgrounds.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-primary font-bold font-headline italic text-2xl">02</span>
+                                <div>
+                                    <h4 class="font-bold mb-1">Flexibility & Adaptability</h4>
+                                    <p class="text-on-surface-variant dark:text-slate-300 text-sm">Thriving in dynamic environments and adapting fast to new situations and learning curves.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-primary font-bold font-headline italic text-2xl">03</span>
+                                <div>
+                                    <h4 class="font-bold mb-1">Dedication</h4>
+                                    <p class="text-on-surface-variant dark:text-slate-300 text-sm">A self-driven sense of accountability both at school and inside the workplace.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 flex items-center gap-4">
+                            <span class="w-8 h-[2px] bg-outline-variant"></span>
+                            Targeted Growth Areas
+                        </h3>
+                        <div class="grid grid-cols-1 gap-6">
+                            <div class="p-6 border border-outline-variant/20 dark:border-white/10 rounded-2xl bg-white/50 dark:bg-slate-800/50">
+                                <h4 class="font-bold mb-2">Decision-making under complexity</h4>
+                                <p class="text-sm text-on-surface-variant dark:text-slate-400">Enhancing analytical thinking specifically for complex business metrics.</p>
+                            </div>
+                            <div class="p-6 border border-outline-variant/20 dark:border-white/10 rounded-2xl bg-white/50 dark:bg-slate-800/50">
+                                <h4 class="font-bold mb-2">Time Management</h4>
+                                <p class="text-sm text-on-surface-variant dark:text-slate-400">Jugging diverse roles effectively by improving planning and defining strict priorities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Closing -->
+        <section class="max-w-4xl mx-auto px-8 text-center pb-12 reveal-on-scroll">
+            <h2 class="text-4xl font-headline font-bold mb-8">Ready to collaborate?</h2>
+            <p class="text-lg text-on-surface-variant dark:text-slate-300 mb-10">I am always open to discussing new opportunities, strategic partnerships, or just sharing insights.</p>
+            <a class="inline-flex items-center gap-3 bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-4 rounded-full font-semibold shadow-lg hover:scale-105 transition-transform" href="contact.html">
+                Get in touch
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low dark:bg-slate-950 py-16 mt-20 border-t border-outline-variant/20 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start gap-4">
+                <span class="text-xl font-headline font-bold italic text-[#063555] dark:text-slate-100">Yakshita Singh</span>
+                <p class="text-slate-500 dark:text-slate-400 font-body text-sm">© 2026 Yakshita Singh. All rights reserved.</p>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-fixed hover:underline underline-offset-4 tracking-widest uppercase text-xs font-bold transition-all" href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank">LinkedIn</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-fixed hover:underline underline-offset-4 tracking-widest uppercase text-xs font-bold transition-all" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

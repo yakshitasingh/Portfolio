@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact | Yakshita Singh</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="scripts/tailwind-config.js"></script>
+    <link href="styles/global.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container page-transition">
+
+    <!-- TopNavBar -->
+    <nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full glass-nav flex justify-between items-center px-8 py-3 z-50">
+        <a href="index.html" class="text-xl font-bold italic text-slate-900 dark:text-slate-100 font-headline hover:opacity-80 transition-opacity">Yakshita Singh</a>
+        <div class="hidden md:flex gap-1 items-center">
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="index.html">Home</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="about.html">About</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="projects.html">Projects</a>
+            <a class="px-5 py-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-surface-container hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-slate-200 transition-all font-bold tracking-widest uppercase text-xs active:scale-95" href="development.html">Development</a>
+            <a class="px-5 py-2 rounded-full bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed font-bold tracking-widest uppercase text-xs transition-all active:scale-95" href="contact.html">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button id="theme-toggle" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:scale-110 transition-transform shadow-sm" aria-label="Toggle Dark Mode">
+                <span class="material-symbols-outlined dark:hidden" data-icon="dark_mode">dark_mode</span>
+                <span class="material-symbols-outlined hidden dark:block text-primary-fixed" data-icon="light_mode">light_mode</span>
+            </button>
+            <a href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank" class="hidden md:flex">
+                <span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:scale-110 transition-transform" data-icon="account_circle">account_circle</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Pill -->
+    <nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[320px] rounded-[2rem] glass-nav z-[60] flex justify-between items-center px-4 py-3 shadow-[0_12px_24px_rgba(0,0,0,0.1)] dark:shadow-[0_12px_24px_rgba(0,0,0,0.4)]">
+        <a href="index.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Home">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="home">home</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Home</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="About">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="person">person</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">About</span>
+        </a>
+        <a href="projects.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Projects">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="dashboard">dashboard</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Work</span>
+        </a>
+        <a href="development.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-95" aria-label="Development">
+            <span class="material-symbols-outlined text-[1.4rem]" data-icon="insights">insights</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5 hidden">Grow</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center justify-center w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary-fixed/20 text-primary dark:text-primary-fixed transition-colors active:scale-95" aria-label="Contact">
+            <span class="material-symbols-outlined text-[1.4rem]" style="font-variation-settings: 'FILL' 1" data-icon="mail">mail</span>
+            <span class="text-[0.55rem] font-bold uppercase tracking-widest mt-0.5">Contact</span>
+        </a>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <!-- Hero Section -->
+        <div class="mb-20 text-center md:text-left flex flex-col md:flex-row md:items-end md:justify-between gap-8 reveal-on-scroll">
+            <div class="max-w-2xl">
+                <span class="text-[0.75rem] tracking-[0.2em] uppercase font-label text-primary font-bold mb-4 block">Get in Touch</span>
+                <h1 class="text-5xl md:text-7xl font-headline font-bold text-on-surface leading-tight">Contact Me.</h1>
+            </div>
+            <p class="font-body text-lg text-on-surface-variant dark:text-slate-300 max-w-md leading-relaxed">
+                Whether you're looking for an analytical mind to join your team or just want to collaborate, my inbox is always open.
+            </p>
+        </div>
+
+        <!-- Bento Grid Contact Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Contact Info Sidebar -->
+            <div class="lg:col-span-4 flex flex-col gap-6 reveal-on-scroll delay-100">
+                <!-- Connect Card -->
+                <div class="p-8 rounded-3xl bg-surface-container-low dark:bg-slate-800 border border-white/50 dark:border-white/5 flex flex-col justify-between h-full group hover:shadow-lg transition-all duration-500">
+                    <div>
+                        <h3 class="text-2xl font-headline mb-8">Direct Channels</h3>
+                        <div class="space-y-8">
+                            <a class="flex items-center gap-4 group/link" href="mailto:113438@icl.school.nz">
+                                <div class="w-12 h-12 rounded-full bg-primary-container dark:bg-slate-700 border border-white/20 flex items-center justify-center text-on-primary-container dark:text-primary-fixed group-hover/link:scale-110 transition-transform duration-300 shadow-sm">
+                                    <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[0.65rem] uppercase tracking-widest text-on-surface-variant font-label">Email</span>
+                                    <span class="text-on-surface dark:text-slate-200 font-body font-medium">113438@icl.school.nz</span>
+                                </div>
+                            </a>
+                            <a class="flex items-center gap-4 group/link" href="tel:+640274244382">
+                                <div class="w-12 h-12 rounded-full bg-secondary-container dark:bg-slate-700 border border-white/20 flex items-center justify-center text-on-secondary-container dark:text-primary-fixed group-hover/link:scale-110 transition-transform duration-300 shadow-sm">
+                                    <span class="material-symbols-outlined" data-icon="call">call</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[0.65rem] uppercase tracking-widest text-on-surface-variant font-label">Phone</span>
+                                    <span class="text-on-surface dark:text-slate-200 font-body font-medium">+64 027 424 4382</span>
+                                </div>
+                            </a>
+                            <a class="flex items-center gap-4 group/link" href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank">
+                                <div class="w-12 h-12 rounded-full bg-tertiary-container dark:bg-slate-700 border border-white/20 flex items-center justify-center text-on-tertiary-container dark:text-primary-fixed group-hover/link:scale-110 transition-transform duration-300 shadow-sm">
+                                    <span class="material-symbols-outlined" data-icon="link">link</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[0.65rem] uppercase tracking-widest text-on-surface-variant font-label">LinkedIn</span>
+                                    <span class="text-on-surface dark:text-slate-200 font-body font-medium">/in/yakshita-singh</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abstract Visual Card -->
+                <div class="min-h-[160px] rounded-3xl bg-gradient-to-br from-primary to-primary-container relative overflow-hidden premium-shadow">
+                    <div class="absolute inset-0 opacity-20 mix-blend-overlay">
+                        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"/>
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center p-6 text-center">
+                        <span class="text-on-primary font-headline text-2xl italic tracking-wide">Ready for Innovation.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Section -->
+            <div class="lg:col-span-8 reveal-on-scroll delay-200">
+                <div class="glass-panel p-8 md:p-12 rounded-[2.5rem] h-full shadow-lg relative overflow-hidden border border-white/40 dark:border-white/5">
+                    <h2 class="text-3xl font-headline mb-8 text-on-surface dark:text-slate-100">Send a Message</h2>
+                    <!-- Dummy form action for UI purposes -->
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10" action="mailto:113438@icl.school.nz" method="post" enctype="text/plain">
+                        <div class="space-y-2">
+                            <label class="text-[0.65rem] uppercase tracking-[0.15em] font-label font-bold text-on-surface-variant px-1">First Name</label>
+                            <input class="w-full bg-surface-container-low dark:bg-slate-700/50 border-none rounded-xl p-4 font-body focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed outline-none transition-all placeholder:text-on-surface-variant/40 dark:text-slate-100" placeholder="Jane" type="text" name="First Name"/>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[0.65rem] uppercase tracking-[0.15em] font-label font-bold text-on-surface-variant px-1">Last Name</label>
+                            <input class="w-full bg-surface-container-low dark:bg-slate-700/50 border-none rounded-xl p-4 font-body focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed outline-none transition-all placeholder:text-on-surface-variant/40 dark:text-slate-100" placeholder="Doe" type="text" name="Last Name"/>
+                        </div>
+                        <div class="md:col-span-2 space-y-2">
+                            <label class="text-[0.65rem] uppercase tracking-[0.15em] font-label font-bold text-on-surface-variant px-1">Email Address</label>
+                            <input class="w-full bg-surface-container-low dark:bg-slate-700/50 border-none rounded-xl p-4 font-body focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed outline-none transition-all placeholder:text-on-surface-variant/40 dark:text-slate-100" placeholder="jane@example.com" type="email" name="Email"/>
+                        </div>
+                        <div class="md:col-span-2 space-y-2">
+                            <label class="text-[0.65rem] uppercase tracking-[0.15em] font-label font-bold text-on-surface-variant px-1">Subject</label>
+                            <select class="w-full bg-surface-container-low dark:bg-slate-700/50 border-none rounded-xl p-4 font-body focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed outline-none transition-all text-on-surface-variant/80 dark:text-slate-100 appearance-none" name="Subject">
+                                <option>Job Opportunity</option>
+                                <option>Consultation Inquiry</option>
+                                <option>Project Collaboration</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2 space-y-2">
+                            <label class="text-[0.65rem] uppercase tracking-[0.15em] font-label font-bold text-on-surface-variant px-1">Message</label>
+                            <textarea class="w-full bg-surface-container-low dark:bg-slate-700/50 border-none rounded-xl p-4 font-body focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed outline-none transition-all placeholder:text-on-surface-variant/40 dark:text-slate-100" placeholder="How can I help you today?" rows="4" name="Message"></textarea>
+                        </div>
+                        <div class="md:col-span-2 pt-2">
+                            <button class="w-full md:w-auto px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-white font-body font-semibold rounded-full hover:scale-[1.02] active:scale-95 transition-all shadow-[0_12px_24px_rgba(141,75,86,0.3)] dark:shadow-[0_12px_24px_rgba(254,170,182,0.15)]" type="submit">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="absolute -top-32 -right-32 w-80 h-80 bg-primary-fixed-dim/30 rounded-full blur-[100px] pointer-events-none z-0"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Location/Map Placeholder -->
+        <div class="mt-20 rounded-3xl overflow-hidden h-[400px] relative group border border-outline-variant/20 dark:border-white/5 reveal-on-scroll">
+            <div class="absolute inset-0 bg-surface-dim dark:bg-slate-900 opacity-20 group-hover:opacity-0 transition-opacity duration-700 pointer-events-none z-10"></div>
+            <img class="w-full h-full object-cover origin-center" src="assets/auckland_map.png"/>
+            <div class="absolute bottom-8 left-8 md:left-12 z-20">
+                <div class="glass-panel px-8 py-6 rounded-2xl border-l-4 border-l-primary shadow-xl">
+                    <p class="text-[0.65rem] uppercase tracking-widest text-on-surface-variant dark:text-slate-300 font-label mb-1">Based In</p>
+                    <p class="text-2xl font-headline font-bold text-slate-900 dark:text-slate-100">Auckland, New Zealand</p>
+                    <p class="text-sm font-body text-slate-600 dark:text-slate-400 mt-2">Available for remote opportunities.</p>
+                </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-background/80 dark:from-slate-950/80 to-transparent pointer-events-none"></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#edf4ff] dark:bg-slate-950 py-16 mt-20 border-t border-outline-variant/20 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <div class="text-lg font-semibold text-[#063555] dark:text-slate-100 font-headline mb-2 italic">Yakshita Singh</div>
+                <p class="text-slate-500 dark:text-slate-400 font-body text-sm">© 2026 Yakshita Singh. All rights reserved.</p>
+            </div>
+            <div class="flex items-center gap-12 font-body text-sm font-bold">
+                <a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-fixed transition-colors tracking-widest uppercase text-xs" href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank">LinkedIn</a>
+                <a class="text-[#8d4b56] dark:text-[#feaab6] hover:opacity-80 transition-opacity tracking-widest uppercase text-xs" href="#">Contact</a>
+            </div>
+            <div class="flex gap-4">
+                <a href="mailto:113438@icl.school.nz" class="w-10 h-10 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-[#063555] dark:text-[#dcedff] shadow-sm cursor-pointer hover:scale-110 transition-transform border border-outline-variant/20 dark:border-white/5">
+                    <span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
+                </a>
+                <a href="https://www.linkedin.com/in/yakshita-singh-57424b193" target="_blank" class="w-10 h-10 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-[#063555] dark:text-[#dcedff] shadow-sm cursor-pointer hover:scale-110 transition-transform border border-outline-variant/20 dark:border-white/5">
+                    <span class="material-symbols-outlined text-xl" data-icon="link">link</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
